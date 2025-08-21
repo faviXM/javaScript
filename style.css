@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+.main {
+  background-color: #fffff0;
+  border: none;
+  border-radius: 8px;
+  width: 600px;
+  height: 90%;
+  margin: 100px auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-content: center;
+  padding-inline: 0;
+  gap: 10px;
+}
+
+.fa-check {
+  color: white;
+  background-color: darkgreen;
+  border: 1px solid black;
+  width: 20px;
+  height: 20px;
+  align-content: center;
+  padding: 1px;
+}
+
+h1 {
+  margin-left: 80px;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+h3 {
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 5px;
+  height: 30px;
+  border-radius: 12px;
+}
+
+.list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.new-list {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border: 1px solid #999;
+  border-radius: 3px;
+  padding: 5px;
+  gap: 5px;
+  height: 32px;
+
+  font-size: 10px;
+}
+
+.main-input {
+  font-size: 10px;
+  padding-left: 10px;
+}
+
+.main-button {
+  padding: 5px;
+  font-size: 10px;
+  color: white;
+  background-color: #4a90e2;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.main-button:hover {
+  background-color: darkblue;
+}
+
+.btn {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  padding: 3px;
+  font-size: 10px;
+}
+
+.clear {
+  background-color: red;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+  font-size: 10px;
+  margin-left: 250px;
+  margin-top: 10px;
+}
+
+.clear:hover {
+  background-color: darkred;
+}
+
+.input:checked + .todo-text {
+  text-decoration: line-through;
+  color: #999;
+}
+
+input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin-right: 5px;
+}
+
+.todo-main {
+  display: flex;
+  align-items: center;
+}
